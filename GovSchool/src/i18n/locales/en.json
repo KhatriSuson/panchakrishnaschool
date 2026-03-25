@@ -1,0 +1,1228 @@
+{
+  "header": {
+    "logo": "School",
+    "home": "Home",
+    "about": "About",
+    "academicProgrammes": "Academic Programmes",
+    "notice": "Notice",
+    "gallery": "Gallery",
+    "admission": "Admission",
+    "login": "Login",
+    "studentLogin": "Student Login",
+    "teacherLogin": "Teacher Login",
+    "studentLoginDesc": "Access grades, assignments",
+    "teacherLoginDesc": "Manage classes, records",
+    "secureLogin": "Secure login for students and staff",
+    "language": "Language",
+    "english": "English",
+    "nepali": "नेपाली"
+  },
+  "menu": {
+    "title": "Menu",
+    "needHelp": "Need help? Contact us at",
+    "contactEmail": "info@school.com"
+  },
+
+   "home": {
+    "hero": {
+      "title": "EDUCATION FOR EVERY",
+      "titleHighlight": "STAGE OF LIFE",
+      "description": "Quality education from Grade 1 to Grade 12 in a safe and supportive learning environment.",
+      "admissionButton": "Admission Open",
+      "academicButton": "View Academic"
+    },
+    "levelCards": {
+      "primary": {
+        "title": "Primary Level (1-5)",
+        "features": [
+          "Subject-based learning",
+          "Skill and discipline development"
+        ]
+      },
+      "lowerSecondary": {
+        "title": "Lower Secondary (6-8)",
+        "features": [
+          "Subject-based learning",
+          "Skill and discipline development"
+        ]
+      },
+      "secondary": {
+        "title": "Secondary Level (9-12)",
+        "features": [
+          "Subject-based learning",
+          "Skill and discipline development"
+        ]
+      }
+    },
+    "about": {
+      "title": "ABOUT OUR SCHOOL",
+      "subtitle": "Government Secondary School Grade (1 - 12)",
+      "description1": "Government Secondary School is a public educational institution dedicated to providing quality education from Grade 1 to Grade 12.",
+      "description2": "We focus on academic excellence, discipline, moral values, and the overall development of students in a safe and inclusive learning environment.",
+      "readMore": "Read More About Us",
+      "features": [
+        {
+          "title": "Qualified & Experienced Teachers",
+          "icon": "FaGraduationCap"
+        },
+        {
+          "title": "Safe and Supportive Campus",
+          "icon": "FaShieldAlt"
+        },
+        {
+          "title": "Modern Labs & Library",
+          "icon": "FaBookOpen"
+        },
+        {
+          "title": "Sports & Extra Activities",
+          "icon": "FaRunning"
+        }
+      ]
+    },
+    "news": {
+      "title": "Latest News and Events",
+      "events": [
+        {
+          "title": "Upcoming Science Fair",
+          "date": "MARCH 20, 2026",
+          "badge": "Event"
+        },
+        {
+          "title": "Annual Sports Day",
+          "date": "MARCH 25, 2026",
+          "badge": "Event"
+        },
+        {
+          "title": "Parents Meeting",
+          "date": "APRIL 02, 2026",
+          "badge": "Event"
+        }
+      ],
+      "readMore": "Read More"
+    },
+    "principal": {
+      "title": "Message From The Principal",
+      "message1": "Education is not merely the process of acquiring knowledge for future employment; it is a lifelong journey that shapes character, instills values, and builds the foundation for a meaningful life.",
+      "message2": "At School, we believe in nurturing not only the minds but also the hearts of our students. We strive to develop in them a deep understanding of moral and ethical values that will guide them on the right path.",
+      "regards": "With regards,",
+      "name": "Mr. Name",
+      "designation": "Principal, School"
+    },
+    "popupNotice": {
+      "title": "Admission Open 2081",
+      "date": "March 15, 2026",
+      "content": "Admissions are now open for the academic session 2081 for grades 1-12. Limited seats available. Apply now!",
+      "badge": "Important Notice",
+      "detailsTitle": "Important Details:",
+      "details": [
+        "Classes 1-5: Regular admission",
+        "Classes 6-8: Based on previous academic record",
+        "Classes 9-12: Entrance exam required",
+        "Scholarships available for meritorious students"
+      ],
+      "applyButton": "Apply Now",
+      "closeButton": "Close"
+    }
+  },
+  
+  "about": {
+    "hero": {
+      "badge": "NEPAL",
+      "tagline": "EDUCATION FOR ALL",
+      "title": "SCHOOL",
+      "subtitle": "A Government School Serving the Community Since 2042 B.S. (1985 A.D.)",
+      "altImage": "School Building"
+    },
+    "vision": {
+      "title": "Our Vision & Mission",
+      "visionLabel": "Our Vision",
+      "visionText": "To empower every student with knowledge, skills, and values needed to contribute to the development of Nepal and the global community.",
+      "missionLabel": "Our Mission",
+      "missionText": "Providing accessible, inclusive, and quality education to all children of the community, preparing them for higher education and responsible citizenship.",
+      "commitmentButton": "Read Our Commitment",
+      "badge": "COMMUNITY SCHOOL",
+      "altImage": "Students in classroom"
+    },
+    "history": {
+      "title": "Our Journey",
+      "detailedTitle": "Detailed History of Our School",
+      "description1": "Established in 2042 B.S. (1985 A.D.), School began as a small primary school with just 35 students and two teachers. Today, we serve over 1,200 students from grades 1-12, offering both Nepali and English medium instruction.",
+      "description2": "As a government-funded community school, we remain committed to providing affordable, quality education to children from all backgrounds, including those from rural areas and underprivileged families.",
+      "exploreButton": "Explore Our History",
+      "altImage": "School Building",
+      "milestones": [
+        { "year": "2042 B.S. (1985)", "event": "Founded as a primary school with 35 students" },
+        { "year": "2055 B.S. (1998)", "event": "Upgraded to lower secondary level" },
+        { "year": "2065 B.S. (2008)", "event": "Recognized as secondary school" },
+        { "year": "2072 B.S. (2015)", "event": "Started higher secondary program" },
+        { "year": "2075 B.S. (2018)", "event": "Computer lab established with 30 computers" },
+        { "year": "2080 B.S. (2023)", "event": "Achieved 100% SEE pass rate for first time" }
+      ]
+    },
+    "commitment": {
+      "title": "Our Commitment to Excellence",
+      "points": [
+        "Provide free and compulsory education to all children up to secondary level",
+        "Maintain student-teacher ratio of 30:1 for personalized attention",
+        "Regular teacher training and professional development programs",
+        "Implement child-friendly teaching methodologies",
+        "Ensure safe and inclusive learning environment for all students",
+        "Promote extra-curricular activities alongside academics"
+      ]
+    },
+    "team": {
+      "title": "Our Dedicated Team",
+      "subtitle": "Experienced educators committed to student success",
+      "experienceLabel": "Experience",
+      "viewProfile": "View Profile",
+      "members": [
+        {
+          "name": "Krishna Prasad Sharma",
+          "role": "Principal",
+          "qualification": "M.Ed. in Educational Leadership",
+          "experience": "25 years",
+          "image": "/src/assets/student.jpg",
+          "description": "Leading the school with dedication and vision since 2065 B.S."
+        },
+        {
+          "name": "Sita Devi Adhikari",
+          "role": "Vice Principal",
+          "qualification": "M.A. in English, B.Ed.",
+          "experience": "20 years",
+          "image": "/src/assets/student.jpg",
+          "description": "Passionate about curriculum development and teacher training."
+        },
+        {
+          "name": "Ganesh Bahadur Thapa",
+          "role": "Senior Teacher - Mathematics",
+          "qualification": "M.Sc. in Mathematics",
+          "experience": "18 years",
+          "image": "/src/assets/student.jpg",
+          "description": "Known for innovative teaching methods and SEE preparation."
+        },
+        {
+          "name": "Radhika Kumari Poudel",
+          "role": "Senior Teacher - Science",
+          "qualification": "M.Sc. in Physics",
+          "experience": "15 years",
+          "image": "/src/assets/student.jpg",
+          "description": "Guiding students in science projects and lab work."
+        },
+        {
+          "name": "Bishnu Prasad Ghimire",
+          "role": "Account Officer",
+          "qualification": "M.Com., MBA",
+          "experience": "12 years",
+          "image": "/src/assets/red-buildings-households.jpg",
+          "description": "Managing school finances and scholarship distribution."
+        },
+        {
+          "name": "Laxmi Kumari Shrestha",
+          "role": "Early Childhood Coordinator",
+          "qualification": "B.Ed. in ECE",
+          "experience": "14 years",
+          "image": "/src/assets/student.jpg",
+          "description": "Specializing in foundational learning for primary grades."
+        }
+      ]
+    },
+    "community": {
+      "title": "Community Partners",
+      "subtitle": "Working together for the betterment of education",
+      "leaderLabel": "Community Leader",
+      "members": [
+        {
+          "name": "Ram Chandra Poudel",
+          "role": "School Management Committee Chairperson",
+          "contribution": "Leading community engagement and infrastructure development for 8 years",
+          "image": "/src/assets/red-buildings-households.jpg"
+        },
+        {
+          "name": "Durga Devi Bhattarai",
+          "role": "Parent-Teacher Association President",
+          "contribution": "Bridging communication between parents and school administration",
+          "image": "/src/assets/student.jpg"
+        },
+        {
+          "name": "Chitra Bahadur KC",
+          "role": "Local Ward Member",
+          "contribution": "Coordinating with local government for school grants and resources",
+          "image": "/src/assets/red-buildings-households.jpg"
+        },
+        {
+          "name": "Mina Kumari Pariyar",
+          "role": "Child Protection Committee Member",
+          "contribution": "Ensuring safe and inclusive environment for all students",
+          "image": "/src/assets/student.jpg"
+        },
+        {
+          "name": "Hari Prasad Neupane",
+          "role": "Alumni Association Representative",
+          "contribution": "Connecting former students and organizing alumni events",
+          "image": "/src/assets/red-buildings-households.jpg"
+        },
+        {
+          "name": "Shanti Maya Tamang",
+          "role": "Community Health Volunteer",
+          "contribution": "Organizing health camps and awareness programs",
+          "image": "/src/assets/student.jpg"
+        }
+      ]
+    },
+    "values": {
+      "title": "Our Core Values",
+      "subtitle": "The principles that guide our teaching and community relationships.",
+      "cards": {
+        "nationalPride": {
+          "title": "National Pride",
+          "desc": "Preserving and promoting Nepali culture, tradition, and values in education."
+        },
+        "qualityEducation": {
+          "title": "Quality Education",
+          "desc": "Providing equal access to quality education for all students regardless of background."
+        },
+        "greenCampus": {
+          "title": "Green Campus",
+          "desc": "Maintaining a clean, eco-friendly environment with gardens and open spaces."
+        },
+        "communityPartnership": {
+          "title": "Community Partnership",
+          "desc": "Active involvement of parents, guardians, and local community in school development."
+        }
+      }
+    },
+    "stats": [
+      { "value": "35+", "label": "Years of Service" },
+      { "value": "1200+", "label": "Current Students" },
+      { "value": "35", "label": "Qualified Teachers" },
+      { "value": "100%", "label": "SEE Pass Rate" }
+    ],
+    "modal": {
+      "close": "Close",
+      "qualification": "Qualification",
+      "experience": "Experience",
+      "contribution": "Contribution"
+    }
+  },
+
+  "academic": {
+    "hero": {
+      "badge": "NEPAL",
+      "tagline": "ACADEMIC EXCELLENCE",
+      "title": "Academic Programmes",
+      "subtitle": "Comprehensive education from primary to secondary level following National Curriculum",
+      "altImage": "Students in classroom"
+    },
+    "nav": {
+      "programmes": "Programmes",
+      "admission": "Admission",
+      "rules": "Rules",
+      "calendar": "Calendar",
+      "facilities": "Facilities"
+    },
+    "programmesTitle": "Academic Programs",
+    "programmesSubtitle": "Structured learning pathways designed for student success",
+    "coreSubjects": "Core Subjects",
+    "availableStreams": "Available Streams",
+    "commonSubjects": "Common Subjects",
+    "programmes": [
+      {
+        "level": "Primary Level (Grades 1-5)",
+        "description": "Foundation years focusing on basic literacy, numeracy, and holistic development.",
+        "subjects": ["Nepali", "English", "Mathematics", "Science", "Social Studies", "Health & Physical Education"],
+        "icon": "FaBook"
+      },
+      {
+        "level": "Lower Secondary (Grades 6-8)",
+        "description": "Building strong fundamentals with introduction to specialized subjects.",
+        "subjects": ["Nepali", "English", "Mathematics", "Science", "Social Studies", "Computer Science", "Sanskrit", "Occupational Education"],
+        "icon": "GiBookshelf"
+      },
+      {
+        "level": "Secondary Level (Grades 9-12)",
+        "description": "Comprehensive secondary education with specialized streams for SEE and NEB examinations.",
+        "streams": ["Science (Biology/Mathematics)", "Management", "Education", "Humanities"],
+        "commonSubjects": ["Compulsory Nepali", "Compulsory English", "Compulsory Social Studies", "Compulsory Mathematics"],
+        "icon": "FaLaptop"
+      }
+    ],
+    "admission": {
+      "title": "Admission Procedures",
+      "subtitle": "Simple and transparent process for enrollment",
+      "downloadButton": "Download Application Form",
+      "steps": [
+        {
+          "step": "Step 1",
+          "title": "Application Form",
+          "description": "Fill out the admission application form available at school office or download from website."
+        },
+        {
+          "step": "Step 2",
+          "title": "Document Submission",
+          "description": "Submit required documents: birth certificate, previous school records, passport photos, and citizenship of parents."
+        },
+        {
+          "step": "Step 3",
+          "title": "Entrance Exam",
+          "description": "Appear for the entrance examination conducted for grades 1-12."
+        },
+        {
+          "step": "Step 4",
+          "title": "Interview",
+          "description": "Parent-student interview with the admission committee."
+        },
+        {
+          "step": "Step 5",
+          "title": "Fee Payment",
+          "description": "Pay the admission fee and secure your seat."
+        }
+      ]
+    },
+    "rules": {
+      "title": "Rules and Regulations",
+      "subtitle": "Guidelines for maintaining discipline and academic excellence",
+      "rules": [
+        {
+          "category": "Attendance",
+          "rules": [
+            "Minimum 75% attendance required for final examinations",
+            "Leave application must be submitted in advance",
+            "Students must arrive by 9:45 AM; latecomers marked absent"
+          ]
+        },
+        {
+          "category": "Uniform & Appearance",
+          "rules": [
+            "Complete school uniform must be worn daily",
+            "Clean and tidy appearance with proper haircut",
+            "No jewelry or makeup allowed"
+          ]
+        },
+        {
+          "category": "Academic Conduct",
+          "rules": [
+            "Homework must be submitted on time",
+            "No cheating or malpractice during exams",
+            "Bring all required books and materials to class"
+          ]
+        },
+        {
+          "category": "Discipline",
+          "rules": [
+            "Respect teachers and fellow students",
+            "No bullying or fighting",
+            "Mobile phones strictly prohibited",
+            "Maintain silence in library and study areas"
+          ]
+        }
+      ]
+    },
+    "calendar": {
+      "title": "Academic Calendar 2081",
+      "subtitle": "Important dates and events for the academic year",
+      "calendar": [
+        {
+          "month": "Baishakh (April-May)",
+          "events": [
+            "School Reopening",
+            "New Session Begins",
+            "Orientation for New Students",
+            "Textbook Distribution"
+          ]
+        },
+        {
+          "month": "Jestha-Asar (May-June)",
+          "events": [
+            "First Term Exams (Grades 1-5)",
+            "Parent-Teacher Meeting",
+            "Enrollment for Scholarships"
+          ]
+        },
+        {
+          "month": "Shrawan-Bhadra (July-Aug)",
+          "events": [
+            "Second Term Begins",
+            "Sports Week",
+            "Independence Day Celebration"
+          ]
+        },
+        {
+          "month": "Ashwin-Kartik (Sept-Oct)",
+          "events": [
+            "Dashain Vacation",
+            "Tihar Celebration",
+            "Cultural Programs"
+          ]
+        },
+        {
+          "month": "Mangsir-Poush (Nov-Dec)",
+          "events": [
+            "Second Term Exams",
+            "Science Exhibition",
+            "Winter Vacation"
+          ]
+        },
+        {
+          "month": "Magh-Falgun (Jan-Feb)",
+          "events": [
+            "School Reopens",
+            "Third Term Begins",
+            "Annual Sports Day"
+          ]
+        },
+        {
+          "month": "Chaitra (March-April)",
+          "events": [
+            "SEE Examinations (Grade 10)",
+            "NEB Examinations (Grade 12)",
+            "Annual Exams (Grades 1-9 & 11)",
+            "Result Publication",
+            "Farewell Program"
+          ]
+        }
+      ]
+    },
+    "facilities": {
+      "title": "Our Facilities",
+      "subtitle": "Resources that enhance the learning experience",
+      "facilities": [
+        { "title": "Qualified Teachers", "desc": "Government-trained and experienced faculty" },
+        { "title": "Computer Lab", "desc": "Modern computers with internet facility" },
+        { "title": "Science Lab", "desc": "Well-equipped biology, chemistry, and physics labs" },
+        { "title": "Library", "desc": "Extensive collection of books and reference materials" },
+        { "title": "Sports Facilities", "desc": "Playground, volleyball court, and indoor games" },
+        { "title": "Eco-Club", "desc": "Environmental awareness and conservation activities" }
+      ]
+    },
+    "extracurricular": {
+      "title": "Beyond Academics",
+      "description": "We believe in holistic development. Our students participate in various extracurricular activities that build confidence, teamwork, and creative thinking.",
+      "activities": [
+        "National Spelling Bee",
+        "Science Exhibition",
+        "Cultural Programs",
+        "Art Competition",
+        "Sports Week"
+      ]
+    },
+    "scholarship": {
+      "title": "Scholarship Opportunities",
+      "description": "Government of Nepal provides scholarships for:",
+      "benefits": [
+        "Students from Dalit and marginalized communities",
+        "Girl child education incentive programs",
+        "Merit-based scholarships for top performers",
+        "Students with disabilities"
+      ],
+      "button": "Check Eligibility"
+    }
+  },
+
+  "admission": {
+    "hero": {
+      "badge": "NEPAL",
+      "tagline": "ADMISSIONS OPEN 2081",
+      "title": "Join Our School Family",
+      "subtitle": "Applications are now open for grades 1-12 for the academic session 2081",
+      "altImage": "Students in classroom"
+    },
+    "quickInfo": [
+      { "icon": "FaCalendarAlt", "label": "Academic Session", "value": "2081 (2024-2025)" },
+      { "icon": "FaClock", "label": "Application Deadline", "value": "Jestha 30, 2081" },
+      { "icon": "FaSchool", "label": "Grades Available", "value": "1 to 12" }
+    ],
+    "applyTitle": "Apply for Admission",
+    "applySubtitle": "Select your level and fill the application form",
+    "levelOptions": [
+      { "id": "primary", "label": "Primary (1-5)", "icon": "FaBook" },
+      { "id": "lower-secondary", "label": "Lower Secondary (6-8)", "icon": "FaSchool" },
+      { "id": "secondary", "label": "Secondary (9-12)", "icon": "FaGraduationCap" }
+    ],
+    "grades": {
+      "primary": ["1", "2", "3", "4", "5"],
+      "lowerSecondary": ["6", "7", "8"],
+      "secondary": ["9", "10", "11", "12"]
+    },
+    "streams": [
+      {
+        "id": "science",
+        "label": "Science",
+        "icon": "FaFlask",
+        "description": "Biology, Chemistry, Physics, Mathematics"
+      },
+      {
+        "id": "management",
+        "label": "Management",
+        "icon": "FaChartLine",
+        "description": "Accountancy, Economics, Business Studies"
+      },
+      {
+        "id": "humanities",
+        "label": "Humanities",
+        "icon": "FaUsers",
+        "description": "Sociology, Psychology, History, Literature"
+      }
+    ],
+    "form": {
+      "title": "Application Form",
+      "nationalityDefault": "Nepali",
+      "fileSizeError": "File size should be less than 5MB",
+      "fileTypeError": "Please upload PDF or image files only",
+      "imageTypeError": "Please upload image files only (JPEG, PNG)",
+      "selectGenderError": "Please select gender",
+      "studentPhotoError": "Please upload student photo",
+      "birthCertificateError": "Please upload birth certificate",
+      "marksheetError": "Please upload previous marksheet",
+      "streamError": "Please select a stream for +2",
+      "successMessage": "Application submitted successfully! We will contact you soon.",
+      "personalInfo": "Personal Information",
+      "fullName": "Full Name",
+      "dateOfBirth": "Date of Birth",
+      "gender": "Gender",
+      "selectGender": "Select Gender",
+      "male": "Male",
+      "female": "Female",
+      "other": "Other",
+      "nationality": "Nationality",
+      "permanentAddress": "Permanent Address",
+      "address": "Address",
+      "addressPlaceholder": "Street, Village, Tole",
+      "city": "City/Municipality",
+      "district": "District",
+      "ward": "Ward No.",
+      "wardPlaceholder": "e.g., 5",
+      "temporaryAddress": "Temporary Address",
+      "sameAsPermanent": "Same as Permanent Address",
+      "academicInfo": "Academic Information",
+      "previousSchool": "Previous School",
+      "previousGrade": "Previous Grade Completed",
+      "percentage": "Last Exam Percentage (%)",
+      "applyingGrade": "Applying for Grade",
+      "selectGrade": "Select Grade",
+      "grade": "Grade",
+      "selectStream": "Select Stream for +2",
+      "parentInfo": "Parent/Guardian Information",
+      "fatherName": "Father's Name",
+      "fatherOccupation": "Father's Occupation",
+      "fatherPhone": "Father's Phone",
+      "motherName": "Mother's Name",
+      "motherOccupation": "Mother's Occupation",
+      "motherPhone": "Mother's Phone",
+      "uploadDocuments": "Upload Documents",
+      "studentPhoto": "Student Photo",
+      "imageSizeLimit": "(JPEG, PNG, Max 5MB)",
+      "clickToUpload": "Click to upload",
+      "imageFormat": "JPEG, PNG up to 5MB",
+      "birthCertificate": "Birth Certificate",
+      "pdfSizeLimit": "(PDF, JPEG, PNG, Max 5MB)",
+      "pdfFormat": "PDF, JPEG, PNG up to 5MB",
+      "marksheet": "Previous Marksheet",
+      "optional": "Optional",
+      "submitButton": "Submit Application",
+      "cancelButton": "Cancel"
+    },
+    "processTitle": "Admission Process",
+    "processSubtitle": "Simple and transparent steps to join our school",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Application Form",
+        "description": "Fill out the online application form or collect it from the school office."
+      },
+      {
+        "step": 2,
+        "title": "Document Submission",
+        "description": "Submit required documents: birth certificate, previous marksheets, passport photos, and parent's citizenship."
+      },
+      {
+        "step": 3,
+        "title": "Entrance Exam",
+        "description": "Appear for the entrance examination (for grades 9-12)."
+      },
+      {
+        "step": 4,
+        "title": "Interview",
+        "description": "Parent-student interview with the admission committee."
+      },
+      {
+        "step": 5,
+        "title": "Fee Payment",
+        "description": "Pay the admission fee to confirm your seat."
+      }
+    ],
+    "feeTitle": "Fee Structure (Monthly)",
+    "feeSubtitle": "Affordable and transparent fee structure for all grades",
+    "feeTable": {
+      "grade": "Grade Level",
+      "admissionFee": "Admission Fee (रू)",
+      "tuitionFee": "Tuition Fee (रू)",
+      "examFee": "Exam Fee (रू)",
+      "total": "Total (रू)"
+    },
+    "feeStructure": [
+      { "grade": "Primary (1-5)", "admissionFee": "2000", "tuitionFee": "1500", "examFee": "500", "total": "4000" },
+      { "grade": "Lower Secondary (6-8)", "admissionFee": "2500", "tuitionFee": "1800", "examFee": "600", "total": "4900" },
+      { "grade": "Secondary (9-10)", "admissionFee": "3000", "tuitionFee": "2200", "examFee": "700", "total": "5900" },
+      { "grade": "Science (11-12)", "admissionFee": "4000", "tuitionFee": "3000", "examFee": "800", "total": "7800" },
+      { "grade": "Management (11-12)", "admissionFee": "3500", "tuitionFee": "2500", "examFee": "800", "total": "6800" },
+      { "grade": "Humanities (11-12)", "admissionFee": "3000", "tuitionFee": "2200", "examFee": "800", "total": "6000" }
+    ],
+    "feeNote": "* Additional charges for lab, sports, and library may apply",
+    "importantDatesTitle": "Important Dates",
+    "importantDates": [
+      { "event": "Application Start Date", "date": "Baishakh 1, 2081 (April 14, 2024)" },
+      { "event": "Application Deadline", "date": "Jestha 30, 2081 (June 13, 2024)" },
+      { "event": "Entrance Exam (9-12)", "date": "Asar 15, 2081 (June 29, 2024)" },
+      { "event": "Result Publication", "date": "Asar 25, 2081 (July 9, 2024)" },
+      { "event": "Class Start Date", "date": "Shrawan 1, 2081 (July 17, 2024)" }
+    ],
+    "documentsTitle": "Documents Required",
+    "requiredDocuments": [
+      "Birth Certificate (Original + 2 copies)",
+      "Previous Academic Marksheets/Report Cards",
+      "4 Passport Size Photographs",
+      "Father/Mother's Citizenship Certificate",
+      "Transfer Certificate (if applicable)",
+      "Character Certificate from previous school",
+      "Caste/Citizenship Certificate (for scholarship)"
+    ],
+    "scholarshipTitle": "Scholarship Opportunities",
+    "scholarshipSubtitle": "Government of Nepal and school scholarships for deserving students",
+    "scholarships": [
+      "Merit-based scholarships for top performers",
+      "Scholarships for Dalit and marginalized communities",
+      "Girl child education incentive",
+      "Scholarships for students with disabilities",
+      "Single parent/Orphan scholarship"
+    ],
+    "contactTitle": "Need Help?",
+    "contactSubtitle": "Contact our admission office for any queries",
+    "contact": {
+      "call": "Call Us",
+      "email": "Email Us",
+      "visit": "Visit Us",
+      "hours": "Office Hours: 10 AM - 4 PM"
+    }
+  },
+
+   "notice": {
+    "hero": {
+      "badge": "NEPAL",
+      "tagline": "STAY INFORMED",
+      "title": "NOTICES & CIRCULARS",
+      "subtitle": "Stay updated with the latest announcements from School",
+      "altImage": "School Building"
+    },
+    "locale": "en-US",
+    "categories": ["All", "Academic", "Admission", "Exam", "Holiday", "Sports", "Scholarship"],
+    "search": {
+      "placeholder": "Search notices..."
+    },
+    "newBadge": "New",
+    "postedBy": "Posted by",
+    "viewPdf": "View PDF",
+    "download": "Download",
+    "noNotices": "No notices found",
+    "adjustSearch": "Try adjusting your search or filter",
+    "loadMore": "Load More Notices",
+    "subscribe": {
+      "title": "Subscribe to Notices",
+      "description": "Get all notices and circulars directly in your email or mobile",
+      "emailPlaceholder": "Enter your email address",
+      "button": "Subscribe",
+      "footer": "Government of Nepal • Ministry of Education • School"
+    },
+    "footer": "For official notices and circulars • Contact: info@school.edu.np",
+    "noticesList": [
+      {
+        "id": 1,
+        "title": "SEE Examination Routine 2081",
+        "date": "2024-03-15",
+        "category": "Exam",
+        "description": "Secondary Education Examination (SEE) routine for grade 10 has been published. Exams will start from Chaitra 15, 2081.",
+        "fileUrl": "#",
+        "isNew": true,
+        "author": "Exam Department"
+      },
+      {
+        "id": 2,
+        "title": "Admission Open for Grades 1-12",
+        "date": "2024-03-10",
+        "category": "Admission",
+        "description": "Applications are invited for admission in grades 1-12 for the academic session 2081. Submit application by Chaitra 30.",
+        "fileUrl": "#",
+        "isNew": true,
+        "author": "Administration"
+      },
+      {
+        "id": 3,
+        "title": "Scholarship Application Notice",
+        "date": "2024-03-05",
+        "category": "Scholarship",
+        "description": "Applications invited for government scholarships for deserving students from Dalit, marginalized, and underprivileged communities.",
+        "fileUrl": "#",
+        "isNew": false,
+        "author": "Scholarship Committee"
+      },
+      {
+        "id": 4,
+        "title": "Winter Vacation Schedule",
+        "date": "2024-02-28",
+        "category": "Holiday",
+        "description": "School will remain closed for winter vacation from Poush 20 to Magh 10. School reopens on Magh 11.",
+        "fileUrl": "#",
+        "isNew": false,
+        "author": "Administration"
+      },
+      {
+        "id": 5,
+        "title": "Annual Sports Week 2081",
+        "date": "2024-02-20",
+        "category": "Sports",
+        "description": "Annual sports week will be organized from Falgun 10 to Falgun 15. All students are encouraged to participate.",
+        "fileUrl": "#",
+        "isNew": false,
+        "author": "Sports Department"
+      },
+      {
+        "id": 6,
+        "title": "Parent-Teacher Meeting",
+        "date": "2024-02-15",
+        "category": "Academic",
+        "description": "Parent-teacher meeting for grades 9-12 will be held on Falgun 25. Progress reports will be distributed.",
+        "fileUrl": "#",
+        "isNew": false,
+        "author": "Academic Department"
+      },
+      {
+        "id": 7,
+        "title": "Science Exhibition 2081",
+        "date": "2024-02-10",
+        "category": "Academic",
+        "description": "Inter-school science exhibition will be organized on Falgun 28. Interested students can register with their class teacher.",
+        "fileUrl": "#",
+        "isNew": false,
+        "author": "Science Department"
+      },
+      {
+        "id": 8,
+        "title": "Computer Lab Timings",
+        "date": "2024-02-05",
+        "category": "Academic",
+        "description": "Computer lab will remain open for students from 10 AM to 4 PM on Saturdays for practice.",
+        "fileUrl": "#",
+        "isNew": false,
+        "author": "IT Department"
+      }
+    ]
+  },
+
+  "gallery": {
+    "title": "OUR GALLERY",
+    "subtitle": "Capturing moments of learning, growth, and joy at our institution.",
+    "categories": ["Events", "Classroom", "Sports", "Campus"],
+    "modal": {
+      "close": "Close"
+    },
+    "noImages": "No images found in this category.",
+    "credit": "School photographs featuring our campus and students",
+    "images": {
+      "mainBuilding": "Main School Building",
+      "schoolEntrance": "School Entrance",
+      "studentsInClassroom": "Students in Classroom",
+      "learningSession": "Learning Session",
+      "studentGathering": "Student Gathering",
+      "schoolCelebration": "School Celebration",
+      "playgroundView": "Playground View",
+      "sportsUniform": "Students in Sports Uniform",
+      "schoolGrounds": "School Grounds"
+    }
+  },
+  "forgotPassword": {
+    "hero": {
+      "altImage": "School Building",
+      "badge": "NEPAL",
+      "tagline": "ACCOUNT RECOVERY",
+      "title": "Forgot Password?",
+      "subtitle": "Don't worry! Enter your email address and we'll send you instructions to reset your password."
+    },
+    "validation": {
+      "emailRequired": "Please enter your email address",
+      "validEmail": "Please enter a valid email address"
+    },
+    "success": {
+      "title": "Check Your Email!",
+      "message": "We've sent password reset instructions to:",
+      "backToLogin": "Back to Login",
+      "tryAgain": "Didn't receive email? Try again"
+    },
+    "form": {
+      "title": "Reset Your Password",
+      "subtitle": "Enter your registered email address to receive reset instructions",
+      "emailLabel": "Email Address",
+      "emailPlaceholder": "your@email.com",
+      "sendButton": "Send Reset Instructions",
+      "sending": "Sending...",
+      "backToLogin": "Back to Login"
+    },
+    "help": {
+      "note": "Note:",
+      "message": "If you don't receive the email within a few minutes, please check your spam folder or contact the school administration for assistance.",
+      "title": "Still Need Help?",
+      "subtitle": "Contact our support team for assistance with your account",
+      "contactSupport": "Contact Support",
+      "returnHome": "Return to Home"
+    }
+  },
+  "teacherDashboard": {
+    "header": {
+      "title": "Teacher Portal"
+    },
+    "teacher": {
+      "name": "Krishna Prasad Sharma",
+      "subject": "Mathematics"
+    },
+    "search": {
+      "placeholder": "Search..."
+    },
+    "tabs": {
+      "notices": "Notices",
+      "assignments": "Assignments",
+      "notes": "Notes",
+      "results": "Results"
+    },
+    "profile": {
+      "id": "ID",
+      "logout": "Logout"
+    },
+    "filter": {
+      "for": "for",
+      "class": "Class",
+      "section": "Section",
+      "allSections": "All Sections"
+    },
+    "notices": {
+      "title": "Notices",
+      "create": "Create Notice",
+      "noNotices": "No notices found",
+      "target": "Target",
+      "sections": "Sections",
+      "posted": "Posted",
+      "by": "By",
+      "examples": {
+        "parentMeeting": {
+          "title": "Parent-Teacher Meeting",
+          "content": "Parent-Teacher meeting for class 10 will be held on Saturday."
+        },
+        "examSchedule": {
+          "title": "Exam Schedule",
+          "content": "First term exam schedule for class 10 has been published."
+        }
+      }
+    },
+    "assignments": {
+      "title": "Assignments",
+      "create": "Create Assignment",
+      "noAssignments": "No assignments found",
+      "due": "Due",
+      "marks": "Marks",
+      "posted": "Posted",
+      "target": "Target",
+      "examples": {
+        "quadratic": {
+          "title": "Quadratic Equations Exercise",
+          "description": "Solve problems 1-20 from Chapter 4"
+        }
+      }
+    },
+    "notes": {
+      "title": "Notes",
+      "create": "Create Note",
+      "noNotes": "No notes found",
+      "target": "Target",
+      "posted": "Posted",
+      "examples": {
+        "quadratic": {
+          "title": "Quadratic Equations Summary",
+          "content": "Complete notes on quadratic equations with examples"
+        },
+        "trigonometry": {
+          "title": "Trigonometry Formulas",
+          "content": "All important trigonometric formulas for class 10"
+        }
+      }
+    },
+    "results": {
+      "title": "Results",
+      "add": "Add Result",
+      "noResults": "No results found",
+      "date": "Date",
+      "total": "Total",
+      "pass": "Pass",
+      "roll": "Roll",
+      "student": "Student",
+      "marks": "Marks",
+      "grade": "Grade"
+    },
+    "notifications": {
+      "title": "Notifications",
+      "meeting": "Staff meeting at 3 PM today",
+      "circular": "New circular from principal's office",
+      "examSchedule": "Exam schedule published",
+      "time": {
+        "1hour": "1 hour ago",
+        "3hours": "3 hours ago",
+        "1day": "1 day ago"
+      }
+    },
+    "grades": {
+      "A+": "A+",
+      "A": "A",
+      "B+": "B+",
+      "B": "B",
+      "C+": "C+",
+      "C": "C",
+      "D": "D"
+    },
+    "modals": {
+      "selectAll": "Select All",
+      "clearAll": "Clear All",
+      "selected": "Selected",
+      "cancel": "Cancel",
+      "create": "Create",
+      "update": "Update",
+      "delete": "Delete",
+      "targetClasses": "Target Classes",
+      "targetSections": "Target Sections",
+      "notice": {
+        "create": "Create Notice",
+        "edit": "Edit Notice",
+        "title": "Title",
+        "content": "Content"
+      },
+      "assignment": {
+        "create": "Create Assignment",
+        "title": "Title",
+        "subject": "Subject",
+        "description": "Description",
+        "dueDate": "Due Date",
+        "totalMarks": "Total Marks"
+      },
+      "note": {
+        "create": "Create Note",
+        "title": "Title",
+        "subject": "Subject",
+        "content": "Content"
+      },
+      "result": {
+        "add": "Add Result",
+        "examName": "Exam Name",
+        "subject": "Subject",
+        "totalMarks": "Total Marks",
+        "passMarks": "Pass Marks",
+        "enterMarks": "Enter Student Marks",
+        "marksPlaceholder": "Marks",
+        "save": "Save Result"
+      },
+      "deleteConfirm": {
+        "title": "Confirm Delete",
+        "message": "Are you sure you want to delete this?"
+      }
+    }
+  },
+  "studentDashboard": {
+    "locale": "en-US",
+    "header": {
+      "title": "Student Portal"
+    },
+    "welcome": {
+      "message": "Welcome back"
+    },
+    "search": {
+      "placeholder": "Search..."
+    },
+    "profile": {
+      "logout": "Logout",
+      "roll": "Roll"
+    },
+    "tabs": {
+      "assignments": "Assignments",
+      "notes": "Notes",
+      "notices": "Notices",
+      "results": "Results"
+    },
+    "student": {
+      "name": "Ram Thapa",
+      "grade": "10 A"
+    },
+    "subjects": {
+      "mathematics": "Mathematics",
+      "science": "Science",
+      "english": "English",
+      "nepali": "Nepali"
+    },
+    "assignments": {
+      "title": "My Assignments",
+      "due": "Due",
+      "viewDetails": "View Details",
+      "status": {
+        "pending": "Pending",
+        "submitted": "Submitted",
+        "graded": "Graded"
+      },
+      "examples": {
+        "quadratic": {
+          "title": "Quadratic Equations Exercise",
+          "description": "Solve problems 1-20 from Chapter 4"
+        },
+        "chemicalReaction": {
+          "title": "Chemical Reactions Lab Report",
+          "description": "Write a detailed report on chemical reactions"
+        },
+        "environmentalEssay": {
+          "title": "Essay on Environmental Issues",
+          "description": "Write a 500-word essay"
+        },
+        "poemAnalysis": {
+          "title": "Poem Analysis",
+          "description": "Analyze the poem 'Mero Desh'"
+        }
+      }
+    },
+    "notes": {
+      "title": "Study Notes",
+      "downloadPdf": "Download PDF",
+      "examples": {
+        "quadratic": {
+          "title": "Quadratic Equations Summary",
+          "content": "Complete notes on quadratic equations with solved examples and practice problems."
+        },
+        "chemicalReactions": {
+          "title": "Chemical Reactions",
+          "content": "Important chemical reactions with equations and explanations."
+        },
+        "essayTips": {
+          "title": "Essay Writing Tips",
+          "content": "Tips and structure for writing effective essays."
+        }
+      }
+    },
+    "notices": {
+      "title": "Notices",
+      "postedBy": "Posted by",
+      "author": {
+        "principal": "Principal",
+        "examDept": "Exam Department",
+        "administration": "Administration"
+      },
+      "examples": {
+        "parentMeeting": {
+          "title": "Parent-Teacher Meeting",
+          "content": "Parent-Teacher meeting for class 10 will be held on Saturday at 10 AM."
+        },
+        "examSchedule": {
+          "title": "Exam Schedule",
+          "content": "First term exam schedule for class 10 has been published. Check the notice board."
+        },
+        "holiday": {
+          "title": "School Holiday",
+          "content": "School will remain closed on Monday due to local festival."
+        }
+      }
+    },
+    "results": {
+      "title": "My Results",
+      "obtained": "Obtained",
+      "total": "Total",
+      "percentage": "Percentage",
+      "download": "Download Result",
+      "exams": {
+        "firstTerm": "First Term Exam"
+      }
+    },
+    "notifications": {
+      "title": "Notifications",
+      "mathsDue": "Mathematics assignment due tomorrow",
+      "notesUploaded": "New notes uploaded for Science",
+      "resultsPublished": "Exam results published",
+      "time": {
+        "1hour": "1 hour ago",
+        "3hours": "3 hours ago",
+        "1day": "1 day ago"
+      }
+    }
+  },
+  "studentLogin": {
+    "hero": {
+      "badge": "NEPAL",
+      "altImage": "Students"
+    },
+    "backToHome": "Back to Home",
+    "title": "Student Login",
+    "subtitle": "Access your student portal",
+    "forgotPassword": "Forgot Password?",
+    "or": "or",
+    "teacherPrompt": "Are you teacher?",
+    "teacherLogin": "Teacher Login",
+    "schoolInfo": "School • Government of Nepal",
+    "form": {
+      "emailLabel": "Email Address",
+      "emailPlaceholder": "student@example.com",
+      "passwordLabel": "Password",
+      "passwordPlaceholder": "••••••••",
+      "signInButton": "Sign In"
+    }
+  },
+  "teacherLogin": {
+    "hero": {
+      "badge": "NEPAL",
+      "altImage": "School Building"
+    },
+    "backToHome": "Back to Home",
+    "title": "Teacher Login",
+    "subtitle": "Access your teaching portal",
+    "forgotPassword": "Forgot Password?",
+    "or": "or",
+    "studentPrompt": "Are you a student?",
+    "studentLogin": "Student Login",
+    "schoolInfo": "School • Government of Nepal",
+    "authorizedOnly": "Authorized personnel only",
+    "form": {
+      "emailLabel": "Email Address",
+      "emailPlaceholder": "teacher@school.edu.np",
+      "passwordLabel": "Password",
+      "passwordPlaceholder": "••••••••",
+      "signInButton": "Sign In"
+    }
+  },
+  "footer": {
+    "branding": {
+      "schoolName": "School",
+      "grades": "Grade 1-12",
+      "description": "Quality education from Grade 1 to Grade 12 in a safe and supportive learning environment."
+    },
+    "siteMap": {
+      "title": "Site Map",
+      "home": "Home",
+      "about": "About",
+      "academics": "Academics",
+      "admissions": "Admissions",
+      "notice": "Notice",
+      "gallery": "Gallery"
+    },
+    "contact": {
+      "title": "Contact",
+      "address": "Location, Kathmandu, Nepal",
+      "phone": "01-1234566, 1234566",
+      "email": "schoolexample@gmail.com",
+      "hours": "Sun-Fri: 10:00 AM - 04:00 PM"
+    },
+    "copyright": "© {{year}} School. All rights reserved.",
+    "links": {
+      "privacyPolicy": "Privacy Policy",
+      "termsOfUse": "Terms of Use",
+      "support": "Support"
+    }
+  }
+
+}
