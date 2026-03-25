@@ -10,8 +10,8 @@ import {
   FaRunning,
   FaTimes
 } from 'react-icons/fa';
-import studentImg from '../assets/student.jpg';
-import buildings from '../assets/red-buildings-households.jpg';
+import studentImg from '../../assets/student.jpg';
+import buildings from '../../assets/red-buildings-households.jpg';
 import { NavLink } from 'react-router-dom';
 import { useState, useEffect } from 'react';
 import { useTranslation } from 'react-i18next';

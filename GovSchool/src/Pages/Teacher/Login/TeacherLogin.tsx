@@ -4,7 +4,7 @@ import { FaLock, FaEnvelope, FaEye, FaEyeSlash } from 'react-icons/fa';
 import { GiMineralPearls } from 'react-icons/gi';
 import { Link, NavLink } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
-import buildings from '../assets/red-buildings-households.jpg';
+import buildings from '../../../assets/red-buildings-households.jpg';
 
 const TeacherLogin = () => {
   const { t } = useTranslation();

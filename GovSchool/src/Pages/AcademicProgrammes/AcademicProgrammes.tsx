@@ -18,7 +18,7 @@ import {
 } from 'react-icons/fa';
 import { GiBookshelf, GiMineralPearls, GiTeacher, GiDiploma } from 'react-icons/gi';
 import { HiOutlineAcademicCap } from 'react-icons/hi';
-import studentImg from '../assets/student.jpg';
+import studentImg from '../../assets/student.jpg';
 import { useTranslation } from 'react-i18next';
 
 // Define types for translation objects

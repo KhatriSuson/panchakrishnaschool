@@ -18,6 +18,7 @@ const Header = () => {
     { name: t('header.notice'), path: '/notice' },
     { name: t('header.gallery'), path: '/gallery' },
     { name: t('header.admission'), path: '/admissions' },
+    { name: t('header.ourTeacher'), path: '/our-teacher' },
   ];
 
   // Change language function

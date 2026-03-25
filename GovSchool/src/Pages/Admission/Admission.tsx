@@ -27,8 +27,8 @@ import {
   FaUsers
 } from 'react-icons/fa';
 import { GiMineralPearls } from 'react-icons/gi';
-import studentImg from '../assets/student.jpg';
-import NepaliDateField from '../components/NepaliDateField';
+import studentImg from '../../assets/student.jpg';
+import NepaliDateField from '../../components/DateConversion/NepaliDateField';
 import {
   Select,
   SelectContent,

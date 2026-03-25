@@ -10,7 +10,7 @@ import {
   FaLock,
   FaShieldAlt
 } from 'react-icons/fa';
-import buildings from '../assets/red-buildings-households.jpg';
+import buildings from '../../assets/red-buildings-households.jpg';
 import { useTranslation } from 'react-i18next';
 
 const ForgotPassword: React.FC = () => {

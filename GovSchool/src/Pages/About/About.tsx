@@ -12,8 +12,8 @@ import {
   FaChalkboardTeacher, 
   FaHandsHelping 
 } from 'react-icons/fa';
-import buildings from '../assets/red-buildings-households.jpg';
-import studentImg from '../assets/student.jpg'; 
+import buildings from '../../assets/red-buildings-households.jpg';
+import studentImg from '../../assets/student.jpg'; 
 import { GiMineralPearls } from 'react-icons/gi';
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';

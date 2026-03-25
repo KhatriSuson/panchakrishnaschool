@@ -3,18 +3,19 @@ import { createRoot } from 'react-dom/client'
 import './index.css'
 import App from './App.tsx'
 import { createBrowserRouter, createRoutesFromElements, Route, RouterProvider } from 'react-router-dom'
-import Index from './Pages/Index.tsx'
-import About from './Pages/About.tsx'
-import AcademicProgrammes from './Pages/AcademicProgrammes.tsx'
-import Gallary from './Pages/Gallary.tsx'
-import Notice from './Pages/Notice.tsx'
-import StudentLogin from './Pages/StudentLogin.tsx'
-import TeacherLogin from './Pages/TeacherLogin.tsx'
-import StudentDashboard from './Pages/StudentDashboard.tsx'
-import TeacherDashboard from './Pages/TeacherDashboard.tsx'
-import Admission from './Pages/Admission.tsx'
-import ForgotPassword from './Pages/ForgotPassword.tsx'
+import Index from './Pages/Home/Index.tsx'
+import About from './Pages/About/About.tsx'
+import AcademicProgrammes from './Pages/AcademicProgrammes/AcademicProgrammes.tsx'
+import Gallary from './Pages/Gallary/Gallary.tsx'
+import Notice from './Pages/Notice/Notice.tsx'
+import StudentLogin from './Pages/Student/Login/StudentLogin.tsx'
+import TeacherLogin from './Pages/Teacher/Login/TeacherLogin.tsx'
+import StudentDashboard from './Pages/Student/Dashboard/StudentDashboard.tsx'
+import TeacherDashboard from './Pages/Teacher/Dashboard/TeacherDashboard.tsx'
+import Admission from './Pages/Admission/Admission.tsx'
+import ForgotPassword from './Pages/ForgotPassword/ForgotPassword.tsx'
 import './i18n'; 
+import OurTeacher from './Pages/OurTeachers/OurTeacher.tsx'
 
 const router = createBrowserRouter(
   createRoutesFromElements(
@@ -25,6 +26,7 @@ const router = createBrowserRouter(
       <Route path='admissions' element={<Admission />} />
       <Route path='gallery' element={<Gallary />} />
       <Route path='notice' element={<Notice />} />
+      <Route path='our-teacher' element={<OurTeacher />} />
       <Route path='/student-login' element={<StudentLogin />} />
       <Route path='/teacher-login' element={<TeacherLogin />} />
       <Route path='/student-dashboard' element={<StudentDashboard />} />

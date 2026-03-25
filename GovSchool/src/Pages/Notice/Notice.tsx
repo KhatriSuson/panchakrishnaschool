@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { FaBell, FaFilePdf, FaDownload, FaArrowRight, FaExclamationTriangle, FaRegClock, FaSearch } from 'react-icons/fa';
 import { GiMineralPearls } from 'react-icons/gi';
-import buildings from '../assets/red-buildings-households.jpg';
+import buildings from '../../assets/red-buildings-households.jpg';
 import { useTranslation } from 'react-i18next';
 
 interface NoticeType {

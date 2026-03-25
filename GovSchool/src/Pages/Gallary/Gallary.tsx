@@ -1,8 +1,8 @@
 import React, { useState } from 'react';
 import { motion, type Variants } from 'framer-motion';
 import { FaExpandAlt, FaCameraRetro } from 'react-icons/fa';
-import buildings from '../assets/red-buildings-households.jpg';
-import studentImg from '../assets/student.jpg';
+import buildings from '../../assets/red-buildings-households.jpg';
+import studentImg from '../../assets/student.jpg';
 import { useTranslation } from 'react-i18next';
 
 // Animation Variants
