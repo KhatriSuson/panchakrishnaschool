@@ -32,90 +32,66 @@ interface Teacher {
   };
 }
 
-// Dummy teacher data with same image for all
-const teachersData: Teacher[] = [
+// Static data - only images and social links (no text content)
+const teachersStaticData = [
   {
     id: 1,
-    name: "Ram Prasad Sharma",
-    address: "Kathmandu, Nepal",
-    subject: "Mathematics",
-    shortDescription: "Experienced mathematics teacher with over 10 years of teaching experience. Specializes in making complex problems simple.",
     image: studentImg,
     social: {
       facebook: "https://facebook.com",
       linkedin: "https://linkedin.com",
       twitter: "https://twitter.com",
-      email: "https://gmail.com"
+      email: "mailto:ram.sharma@example.com"
     }
   },
   {
     id: 2,
-    name: "Sita Kumari Neupane",
-    address: "Lalitpur, Nepal",
-    subject: "Science",
-    shortDescription: "Dedicated science teacher who makes learning fun through experiments and practical demonstrations.",
     image: studentImg,
     social: {
       facebook: "https://facebook.com",
       linkedin: "https://linkedin.com",
       twitter: "https://twitter.com",
-      email: "https://gmail.com"
+      email: "mailto:sita.neupane@example.com"
     }
   },
   {
     id: 3,
-    name: "Hari Bahadur Thapa",
-    address: "Bhaktapur, Nepal",
-    subject: "English",
-    shortDescription: "Passionate English literature teacher who inspires students to love reading and writing.",
     image: studentImg,
     social: {
       facebook: "https://facebook.com",
       linkedin: "https://linkedin.com",
       twitter: "https://twitter.com",
-      email: "https://gmail.com"
+      email: "mailto:hari.thapa@example.com"
     }
   },
   {
     id: 4,
-    name: "Gita Adhikari",
-    address: "Pokhara, Nepal",
-    subject: "Social Studies",
-    shortDescription: "Experienced social studies teacher helping students understand culture, history, and society.",
     image: studentImg,
     social: {
       facebook: "https://facebook.com",
       linkedin: "https://linkedin.com",
       twitter: "https://twitter.com",
-      email: "https://gmail.com"
+      email: "mailto:gita.adhikari@example.com"
     }
   },
   {
     id: 5,
-    name: "Krishna Prasad Bhattarai",
-    address: "Biratnagar, Nepal",
-    subject: "Computer Science",
-    shortDescription: "Tech-savvy teacher introducing students to programming and modern technology.",
     image: studentImg,
     social: {
       facebook: "https://facebook.com",
       linkedin: "https://linkedin.com",
       twitter: "https://twitter.com",
-      email: "https://gmail.com"
+      email: "mailto:krishna.bhattarai@example.com"
     }
   },
   {
     id: 6,
-    name: "Maya Devi Pandey",
-    address: "Butwal, Nepal",
-    subject: "Nepali",
-    shortDescription: "Dedicated Nepali teacher promoting the beauty of Nepali language and literature.",
     image: studentImg,
     social: {
       facebook: "https://facebook.com",
       linkedin: "https://linkedin.com",
       twitter: "https://twitter.com",
-      email: "https://gmail.com"
+      email: "mailto:maya.pandey@example.com"
     }
   }
 ];
@@ -143,11 +119,17 @@ const OurTeacher = () => {
   const { t } = useTranslation();
   const [hoveredId, setHoveredId] = useState<number | null>(null);
 
-  // Get teachers from translation or use fallback data
-  const translationTeachers = t('ourTeacher.teachers', { returnObjects: true });
-  const teachers: Teacher[] = Array.isArray(translationTeachers) && translationTeachers.length > 0 
-    ? translationTeachers as Teacher[] 
-    : teachersData;
+  // Get translated teachers data
+  const translatedTeachers = t('ourTeacher.teachers', { returnObjects: true });
+  
+  // Merge translated text data with static data (images and social links)
+  const teachers: Teacher[] = Array.isArray(translatedTeachers) && translatedTeachers.length > 0 
+    ? translatedTeachers.map((teacher: any, index: number) => ({
+        ...teacher,
+        image: teachersStaticData[index]?.image || studentImg,
+        social: teachersStaticData[index]?.social || {}
+      }))
+    : [];
 
   const handleSocialClick = (url: string, e: React.MouseEvent) => {
     e.stopPropagation();
@@ -191,7 +173,7 @@ const OurTeacher = () => {
             transition={{ duration: 0.5, delay: 0.3 }}
             className="text-white/80 font-medium uppercase tracking-[0.3em] text-xs mb-4 block"
           >
-            {t('ourTeacher.hero.tagline', 'OUR FACULTY')}
+            {t('ourTeacher.hero.sectionTitle')}
           </motion.span>
           
           <motion.h1 
@@ -200,7 +182,7 @@ const OurTeacher = () => {
             transition={{ duration: 0.6, delay: 0.4 }}
             className="text-4xl md:text-6xl font-bold text-white mb-6 tracking-tight leading-none drop-shadow-lg"
           >
-            {t('ourTeacher.hero.title', 'Meet Our Teachers')}
+            {t('ourTeacher.hero.title')}
           </motion.h1>
           
           <motion.p 
@@ -209,7 +191,7 @@ const OurTeacher = () => {
             transition={{ duration: 0.6, delay: 0.5 }}
             className="text-xl text-white/80 max-w-2xl mx-auto drop-shadow-md"
           >
-            {t('ourTeacher.hero.subtitle', 'Dedicated educators committed to your child\'s success')}
+            {t('ourTeacher.hero.description')}
           </motion.p>
           
           <motion.div 
@@ -248,7 +230,7 @@ const OurTeacher = () => {
               transition={{ duration: 0.5, delay: 0.1 }}
               className="text-4xl font-bold text-gray-900"
             >
-              {t('ourTeacher.grid.title', 'Our Dedicated Teachers')}
+              {t('ourTeacher.grid.sectionTitle')}
             </motion.h2>
             
             <motion.p 
@@ -257,7 +239,7 @@ const OurTeacher = () => {
               transition={{ duration: 0.5, delay: 0.2 }}
               className="text-gray-500 mt-4 max-w-xl mx-auto"
             >
-              {t('ourTeacher.grid.subtitle', 'Passionate educators who inspire and empower students to reach their full potential')}
+              {t('ourTeacher.grid.sectionDescription')}
             </motion.p>
             
             <motion.div 
@@ -313,6 +295,7 @@ const OurTeacher = () => {
                         className="w-10 h-10 bg-white rounded-full flex items-center justify-center text-blue-600 hover:bg-blue-600 hover:text-white transition-all duration-200 shadow-lg"
                         target="_blank"
                         rel="noopener noreferrer"
+                        aria-label={`Visit ${teacher.name}'s Facebook profile`}
                       >
                         <FaFacebook size={18} />
                       </motion.a>
@@ -328,6 +311,7 @@ const OurTeacher = () => {
                         className="w-10 h-10 bg-white rounded-full flex items-center justify-center text-blue-700 hover:bg-blue-700 hover:text-white transition-all duration-200 shadow-lg"
                         target="_blank"
                         rel="noopener noreferrer"
+                        aria-label={`Visit ${teacher.name}'s LinkedIn profile`}
                       >
                         <FaLinkedin size={18} />
                       </motion.a>
@@ -340,9 +324,10 @@ const OurTeacher = () => {
                         href={teacher.social.twitter}
                         onClick={(e) => handleSocialClick(teacher.social.twitter!, e)}
                         whileHover={{ scale: 1.15 }}
-                        className="w-10 h-10 bg-black rounded-full flex items-center justify-center text-white transition-all duration-200 shadow-lg"
+                        className="w-10 h-10 bg-white rounded-full flex items-center justify-center text-black hover:bg-black hover:text-white transition-all duration-200 shadow-lg"
                         target="_blank"
                         rel="noopener noreferrer"
+                        aria-label={`Visit ${teacher.name}'s Twitter profile`}
                       >
                         <FaXTwitter size={18} />
                       </motion.a>
@@ -352,10 +337,11 @@ const OurTeacher = () => {
                         initial={{ scale: 0 }}
                         animate={{ scale: hoveredId === teacher.id ? 1 : 0 }}
                         transition={{ delay: 0.2, duration: 0.2 }}
-                        href={`mailto:${teacher.social.email}`}
+                        href={teacher.social.email}
                         onClick={(e) => e.stopPropagation()}
                         whileHover={{ scale: 1.15 }}
                         className="w-10 h-10 bg-white rounded-full flex items-center justify-center text-red-500 hover:bg-red-500 hover:text-white transition-all duration-200 shadow-lg"
+                        aria-label={`Send email to ${teacher.name}`}
                       >
                         <FaEnvelope size={18} />
                       </motion.a>
@@ -387,26 +373,47 @@ const OurTeacher = () => {
                     {teacher.shortDescription}
                   </p>
 
-                  
                   {/* Mobile social icons */}
                   <div className="flex gap-2 mt-3 pt-3 border-t border-gray-100 md:hidden">
                     {teacher.social?.facebook && (
-                      <a href={teacher.social.facebook} target="_blank" rel="noopener noreferrer" className="text-gray-500 hover:text-blue-600 transition">
+                      <a 
+                        href={teacher.social.facebook} 
+                        target="_blank" 
+                        rel="noopener noreferrer" 
+                        className="text-gray-500 hover:text-blue-600 transition"
+                        aria-label={`Visit ${teacher.name}'s Facebook profile`}
+                      >
                         <FaFacebook size={14} />
                       </a>
                     )}
                     {teacher.social?.linkedin && (
-                      <a href={teacher.social.linkedin} target="_blank" rel="noopener noreferrer" className="text-gray-500 hover:text-blue-700 transition">
+                      <a 
+                        href={teacher.social.linkedin} 
+                        target="_blank" 
+                        rel="noopener noreferrer" 
+                        className="text-gray-500 hover:text-blue-700 transition"
+                        aria-label={`Visit ${teacher.name}'s LinkedIn profile`}
+                      >
                         <FaLinkedin size={14} />
                       </a>
                     )}
                     {teacher.social?.twitter && (
-                      <a href={teacher.social.twitter} target="_blank" rel="noopener noreferrer" className="text-gray-500 hover:text-blue-400 transition">
+                      <a 
+                        href={teacher.social.twitter} 
+                        target="_blank" 
+                        rel="noopener noreferrer" 
+                        className="text-gray-500 hover:text-black transition"
+                        aria-label={`Visit ${teacher.name}'s Twitter profile`}
+                      >
                         <FaXTwitter size={14} />
                       </a>
                     )}
                     {teacher.social?.email && (
-                      <a href={`mailto:${teacher.social.email}`} className="text-gray-500 hover:text-red-500 transition">
+                      <a 
+                        href={teacher.social.email} 
+                        className="text-gray-500 hover:text-red-500 transition"
+                        aria-label={`Send email to ${teacher.name}`}
+                      >
                         <FaEnvelope size={14} />
                       </a>
                     )}

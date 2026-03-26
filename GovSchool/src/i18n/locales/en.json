@@ -1224,6 +1224,61 @@
       "termsOfUse": "Terms of Use",
       "support": "Support"
     }
+  },
+  "ourTeacher": {
+    "hero": {
+      "sectionTitle": "OUR FACULTY",
+      "title": "Meet Our Teachers",
+      "description": "Dedicated educators committed to your child's success"
+    },
+    "grid": {
+      "sectionTitle": "Our Dedicated Teachers",
+      "sectionDescription": "Passionate educators who inspire and empower students to reach their full potential"
+    },
+    "teachers": [
+      {
+        "id": 1,
+        "name": "Ram Prasad Sharma",
+        "address": "Kathmandu, Nepal",
+        "subject": "Mathematics",
+        "shortDescription": "Experienced mathematics teacher with over 10 years of teaching experience. Specializes in making complex problems simple."
+      },
+      {
+        "id": 2,
+        "name": "Sita Kumari Neupane",
+        "address": "Lalitpur, Nepal",
+        "subject": "Science",
+        "shortDescription": "Dedicated science teacher who makes learning fun through experiments and practical demonstrations."
+      },
+      {
+        "id": 3,
+        "name": "Hari Bahadur Thapa",
+        "address": "Bhaktapur, Nepal",
+        "subject": "English",
+        "shortDescription": "Passionate English literature teacher who inspires students to love reading and writing."
+      },
+      {
+        "id": 4,
+        "name": "Gita Adhikari",
+        "address": "Pokhara, Nepal",
+        "subject": "Social Studies",
+        "shortDescription": "Experienced social studies teacher helping students understand culture, history, and society."
+      },
+      {
+        "id": 5,
+        "name": "Krishna Prasad Bhattarai",
+        "address": "Biratnagar, Nepal",
+        "subject": "Computer Science",
+        "shortDescription": "Tech-savvy teacher introducing students to programming and modern technology."
+      },
+      {
+        "id": 6,
+        "name": "Maya Devi Pandey",
+        "address": "Butwal, Nepal",
+        "subject": "Nepali",
+        "shortDescription": "Dedicated Nepali teacher promoting the beauty of Nepali language and literature."
+      }
+    ]
   }
 
 }
